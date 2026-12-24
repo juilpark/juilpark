@@ -1,18 +1,17 @@
-### DevSecOps
-- Network knowledge at the CCNA level
-- Worked as Server Administrator
-- Newbie on Cloud System
+### DevOps Engineer
+- Building reliable and secure cloud infrastructure
+- Background in Network and Systems Engineering
+- Kubernetes, GitOps and Infrastructure as Code
 
-### Interest
-- Automation
-- Public Cloud FinOps
-- Python, Golang
-- OpenSource Projects
+### Interests
+- Infrastructure Automation
+- Cloud FinOps
+- AI Infrastructure & LLMs
+- Homelab & Self-hosting
+- Open Source Projects
 
-<div align=left>
-  
-<!-- [![Tech Blog Badge](http://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=github&link=https://zzsza.github.io/)](https://abcd.github.io/) -->
+<div align="left">
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/park-ju-il/)](https://www.linkedin.com/in/park-ju-il/) 
+[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/park-ju-il/)
 
 </div>
